@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AESTHETIC | Wear Your Vibe</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Announcement -->
+    <div class="announcement">
+        FREE SHIPPING ON ORDERS ABOVE ₹1499
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <a href="#home" class="logo" aria-label="Aesthetic home">
+            <img src="logo-transparent.png" alt="AESTHETIC T-Shirts — Wear Your Vibe">
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">HOME</a>
+            <a href="#shop">SHOP</a>
+            <a href="#categories">COLLECTIONS</a>
+            <a href="#about">ABOUT</a>
+            <a href="register.html">CREATE ACCOUNT</a>
+            <a href="#contact">CONTACT</a>
+        </nav>
+
+        <div class="nav-icons">
+            <button id="searchToggle" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+            <button id="wishlistNav" aria-label="Wishlist"><i class="fa-regular fa-heart"></i></button>
+            <button id="cartToggle" aria-label="Shopping cart">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span id="cartCount">0</span>
+            </button>
+            <a href="admin.html" class="admin-link" aria-label="Admin login" title="Admin login">
+                <i class="fa-solid fa-user-shield"></i>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+        <a href="#home">
+            <i class="fa-solid fa-house" aria-hidden="true"></i>
+            <span>HOME</span>
+        </a>
+        <a href="#shop">
+            <i class="fa-solid fa-store" aria-hidden="true"></i>
+            <span>SHOP</span>
+        </a>
+        <a href="#categories">
+            <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+            <span>COLLECTIONS</span>
+        </a>
+        <button id="mobileWishlistNav" type="button" aria-label="Wishlist">
+            <i class="fa-regular fa-heart" aria-hidden="true"></i>
+            <span>WISHLIST</span>
+        </button>
+        <button id="mobileCartToggle" class="mobile-cart-button" type="button" aria-label="Shopping cart">
+            <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+            <span>CART</span>
+            <span id="mobileCartCount" class="mobile-cart-count">0</span>
+        </button>
+        <a href="register.html" aria-label="Profile and account">
+            <i class="fa-solid fa-user" aria-hidden="true"></i>
+            <span>PROFILE</span>
+        </a>
+    </nav>
+
+    <!-- Search -->
+    <div class="search-bar" id="searchBar">
+        <input type="text" id="searchInput" placeholder="Search your favourite style...">
+        <button id="searchButton">SEARCH</button>
+    </div>
+
+    <!-- Image Slider -->
+    <section class="image-slider" id="imageSlider" aria-label="Featured collections">
+        <div class="slider-track">
+            <div class="slider-slide">
+                <img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?w=1600"
+                    alt="Featured streetwear collection">
+            </div>
+            <div class="slider-slide">
+                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=1600"
+                    alt="Modern streetwear style">
+            </div>
+            <div class="slider-slide">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1600"
+                    alt="Fashion lifestyle collection">
+            </div>
+        </div>
+        <div class="slider-dots" aria-label="Choose a slide">
+            <button class="slider-dot active" type="button" aria-label="Show slide 1" aria-current="true"></button>
+            <button class="slider-dot" type="button" aria-label="Show slide 2"></button>
+            <button class="slider-dot" type="button" aria-label="Show slide 3"></button>
+        </div>
+    </section>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">THE NEW STREETWEAR COLLECTION</p>
+            <h1>WEAR YOUR<br><span>VIBE.</span></h1>
+            <p class="hero-description">
+                Express Yourself. Define Your Style.<br>
+                Discover clothing that speaks your personality.
+            </p>
+            <div class="hero-buttons">
+                <a href="#shop" class="btn btn-dark">SHOP NOW <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#categories" class="btn btn-outline">EXPLORE COLLECTION</a>
+            </div>
+            <p class="hero-note">STYLE IS A WAY TO SAY WHO YOU ARE.</p>
+        </div>
+
+        <div class="hero-image">
+            <img src="hero-image.jpeg"
+                alt="Streetwear fashion collection">
+            <div class="image-label">YOUR STYLE. YOUR RULES.</div>
+        </div>
+        <div class="hero-number">01 / 04</div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee">
+        <div class="marquee-track">
+            <span>OWN YOUR STYLE ✳ WEAR YOUR VIBE ✳ STAY DIFFERENT ✳</span>
+            <span>OWN YOUR STYLE ✳ WEAR YOUR VIBE ✳ STAY DIFFERENT ✳</span>
+        </div>
+    </div>
+
+    <!-- Premium value strip -->
+    <section class="value-strip" aria-label="Store benefits">
+        <div class="value-item">
+            <i class="fa-solid fa-gem" aria-hidden="true"></i>
+            <div>
+                <strong>PREMIUM FABRIC</strong>
+                <span>Soft. Durable. Everyday comfort.</span>
+            </div>
+        </div>
+        <div class="value-item">
+            <i class="fa-solid fa-truck-fast" aria-hidden="true"></i>
+            <div>
+                <strong>FAST DELIVERY</strong>
+                <span>Free shipping above ₹1499.</span>
+            </div>
+        </div>
+        <div class="value-item">
+            <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+            <div>
+                <strong>SECURE CHECKOUT</strong>
+                <span>Simple and protected payments.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section categories-section" id="categories">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">FIND YOUR FIT</p>
+                <h2>SHOP BY <span>STYLE.</span></h2>
+            </div>
+            <p>Different styles. One identity.</p>
+        </div>
+
+        <div class="category-grid">
+            <a href="#shop" class="category-card" data-category="oversized">
+                <img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=700" alt="Oversized collection">
+                <div class="category-info">
+                    <h3>OVERSIZED TEES</h3><span>EXPLORE →</span>
+                </div>
+            </a>
+            <a href="#shop" class="category-card" data-category="graphic">
+                <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=700" alt="Graphic tees">
+                <div class="category-info">
+                    <h3>GRAPHIC TEES</h3><span>EXPLORE →</span>
+                </div>
+            </a>
+            <a href="#shop" class="category-card" data-category="minimal">
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=700" alt="Minimal t-shirts">
+                <div class="category-info">
+                    <h3>MINIMAL TEES</h3><span>EXPLORE →</span>
+                </div>
+            </a>
+            <a href="#shop" class="category-card" data-category="streetwear">
+                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=700"
+                    alt="Streetwear collection">
+                <div class="category-info">
+                    <h3>STREETWEAR</h3><span>EXPLORE →</span>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section class="section products-section" id="shop">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">CURATED FOR YOU</p>
+                <h2>THE LATEST <span>DROPS.</span></h2>
+            </div>
+            <p>Upgrade your everyday wardrobe.</p>
+        </div>
+
+        <div class="filter-bar">
+            <button class="filter-btn active" data-filter="all">ALL PRODUCTS</button>
+            <button class="filter-btn" data-filter="oversized">OVERSIZED</button>
+            <button class="filter-btn" data-filter="graphic">GRAPHIC</button>
+            <button class="filter-btn" data-filter="minimal">MINIMAL</button>
+            <button class="filter-btn" data-filter="streetwear">STREETWEAR</button>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <!-- About -->
+    <section class="about-section" id="about">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1000"
+                alt="Aesthetic fashion lifestyle">
+        </div>
+        <div class="about-content">
+            <p class="eyebrow">OUR PHILOSOPHY</p>
+            <h2>MORE THAN<br>JUST A <span>T-SHIRT.</span></h2>
+            <p>
+                AESTHETIC is more than a clothing brand. It's a lifestyle,
+                an attitude and a way to express your personality.
+                We believe fashion should be personal, effortless and fearless.
+            </p>
+            <p>Wear what you love. Be who you are.</p>
+            <a href="#shop" class="btn btn-dark">DISCOVER OUR STORY →</a>
+        </div>
+    </section>
+
+    <!-- Promo Banner -->
+    <section class="promo-section">
+        <div>
+            <p class="eyebrow">NOT MADE TO FIT IN</p>
+            <h2>FIND YOUR<br><span>OWN STYLE.</span></h2>
+            <a href="#shop" class="btn btn-light">SHOP COLLECTION →</a>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section reviews-section">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">REAL PEOPLE. REAL STYLE.</p>
+                <h2>THE VIBE <span>CHECK.</span></h2>
+            </div>
+        </div>
+
+        <div class="review-grid">
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Amazing quality and the oversized fit is exactly what I wanted. Definitely ordering again!"</p>
+                <h4>— A Happy Customer</h4>
+            </div>
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Love the minimal design. The fabric feels comfortable and looks premium."</p>
+                <h4>— A Happy Customer</h4>
+            </div>
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Simple, stylish and different. AESTHETIC is my new favourite streetwear brand."</p>
+                <h4>— A Happy Customer</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter" id="contact">
+        <p class="eyebrow">BE PART OF THE COMMUNITY</p>
+        <h2>JOIN THE <span>VIBE.</span></h2>
+        <p>Get updates about new drops, exclusive collections and special offers.</p>
+        <form id="newsletterForm">
+            <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
+            <button type="submit">SUBSCRIBE →</button>
+        </form>
+        <p id="newsletterMessage" class="form-message"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a href="#home" class="logo" aria-label="Aesthetic home">
+                    <img src="logo-transparent.png" alt="AESTHETIC T-Shirts — Wear Your Vibe">
+                </a>
+                <p>Wear what you love.<br>Be who you are.</p>
+            </div>
+            <div>
+                <h4>EXPLORE</h4>
+                <a href="#home">Home</a>
+                <a href="#shop">Shop</a>
+                <a href="#categories">Collections</a>
+                <a href="#about">About Us</a>
+            </div>
+            <div>
+                <h4>HELP</h4>
+                <a href="#contact">Contact Us</a>
+                <a href="#contact">Shipping Policy</a>
+                <a href="#contact">Privacy Policy</a>
+                <a href="#contact">Terms & Conditions</a>
+            </div>
+            <div>
+                <h4>FOLLOW OUR VIBE</h4>
+                <div class="social-icons">
+                    <a href="https://instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://pinterest.com/" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 AESTHETIC. ALL RIGHTS RESERVED.</p>
+            <p>DESIGNED TO BE DIFFERENT.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Drawer -->
+    <div class="overlay" id="overlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="drawer-header">
+            <h2>YOUR BAG (<span id="drawerCount">0</span>)</h2>
+            <button id="closeCart" aria-label="Close cart">✕</button>
+        </div>
+        <div id="cartItems" class="cart-items">
+            <p class="empty-cart">Your bag is currently empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total"><span>SUBTOTAL</span><strong id="cartTotal">₹0</strong></div>
+            <button class="checkout-btn" id="checkoutButton">CONTINUE TO CHECKOUT →</button>
+            <p>Shipping and taxes calculated at checkout.</p>
+        </div>
+    </aside>
+
+    <dialog class="add-confirmation-dialog" id="addConfirmationDialog" aria-labelledby="addConfirmationTitle">
+        <div class="add-confirmation-header">
+            <p class="eyebrow">ADDED TO YOUR BAG</p>
+            <button id="addConfirmationClose" type="button" aria-label="Close">✕</button>
+        </div>
+        <div class="added-product">
+            <img id="addedProductImage" alt="">
+            <div>
+                <h2 id="addConfirmationTitle">Product added</h2>
+                <p id="addedProductPrice"></p>
+            </div>
+        </div>
+        <div class="add-confirmation-actions">
+            <button class="btn btn-outline" id="moreProductsButton" type="button">MORE PRODUCTS</button>
+            <button class="btn btn-dark" id="viewBagButton" type="button">VIEW BAG</button>
+        </div>
+    </dialog>
+
+    <dialog class="checkout-dialog" id="checkoutDialog" aria-labelledby="checkoutTitle">
+        <div class="checkout-dialog-header">
+            <div>
+                <p class="eyebrow">ALMOST YOURS</p>
+                <h2 id="checkoutTitle">DELIVERY DETAILS</h2>
+            </div>
+            <button id="checkoutClose" type="button" aria-label="Close checkout">✕</button>
+        </div>
+
+        <section class="checkout-summary" aria-labelledby="checkoutSummaryTitle">
+            <h3 id="checkoutSummaryTitle">YOUR ORDER</h3>
+            <ul id="checkoutSummaryItems"></ul>
+            <p class="checkout-summary-total">TOTAL <strong id="checkoutSummaryTotal">₹0</strong></p>
+        </section>
+
+        <form class="checkout-form" id="checkoutForm">
+            <label for="customerName">Full name</label>
+            <input id="customerName" name="name" autocomplete="name" maxlength="100" required>
+
+            <label for="customerPhone">Mobile number</label>
+            <input id="customerPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel"
+                pattern="[0-9 +\(\)\-]{10,18}" maxlength="18" required>
+
+            <label for="customerEmail">Email</label>
+            <input id="customerEmail" name="email" type="email" autocomplete="email" maxlength="254" required>
+
+            <label for="customerAddress">Full delivery address</label>
+            <textarea id="customerAddress" name="address" autocomplete="street-address"
+                maxlength="300" rows="3" required></textarea>
+
+            <div class="checkout-form-row">
+                <div>
+                    <label for="customerCity">City</label>
+                    <input id="customerCity" name="city" autocomplete="address-level2" maxlength="80" required>
+                </div>
+                <div>
+                    <label for="customerState">State</label>
+                    <input id="customerState" name="state" autocomplete="address-level1" maxlength="80" required>
+                </div>
+            </div>
+
+            <label for="customerPincode">PIN code</label>
+            <input id="customerPincode" name="pincode" inputmode="numeric" autocomplete="postal-code"
+                pattern="[1-9][0-9]{5}" maxlength="6" required>
+
+            <label class="checkout-consent">
+                <input id="checkoutConsent" name="consent" type="checkbox" required>
+                <span>I agree to share these details with the store admin to process my order. After placing it, WhatsApp opens with details for me to send.</span>
+            </label>
+
+            <p class="checkout-privacy-note">Your details are saved privately for order handling. WhatsApp will not send the prefilled message until you confirm it there.</p>
+            <button class="btn btn-dark" type="submit">PLACE ORDER</button>
+            <p class="checkout-message" id="checkoutMessage" role="alert" aria-live="polite"></p>
+        </form>
+
+        <section class="checkout-success" id="checkoutSuccess" hidden>
+            <h3>ORDER RECEIVED</h3>
+            <p id="checkoutSuccessMessage" role="status" aria-live="polite"></p>
+            <a class="btn btn-dark" id="whatsappOrderLink" target="_blank" rel="noopener noreferrer" hidden>
+                SEND ORDER ON WHATSAPP
+            </a>
+            <button class="btn btn-dark" id="finishCheckout" type="button">CONTINUE SHOPPING</button>
+        </section>
+    </dialog>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
