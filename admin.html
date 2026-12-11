@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin | AESTHETIC</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="admin-page">
+    <header class="admin-page-header">
+        <a href="INDEX.html" class="logo" aria-label="Back to Aesthetic store">
+            <img src="logo-transparent.png" alt="AESTHETIC">
+        </a>
+        <a class="admin-back-link" href="INDEX.html">← BACK TO STORE</a>
+    </header>
+
+    <main class="admin-auth-layout">
+        <section class="admin-card" aria-labelledby="adminPageTitle">
+            <div class="admin-card-heading">
+                <p class="eyebrow">AESTHETIC STORE</p>
+                <h1 id="adminPageTitle">ADMIN LOGIN</h1>
+                <p>Sign in to manage store products.</p>
+            </div>
+
+            <form class="admin-form" id="adminLoginForm">
+                <label for="adminUsername">Username</label>
+                <input id="adminUsername" name="username" autocomplete="username" required>
+
+                <label for="adminPassword">Password</label>
+                <input id="adminPassword" name="password" type="password" autocomplete="current-password" required>
+
+                <button class="btn btn-dark" type="submit">LOGIN</button>
+                <p class="admin-message" id="adminLoginMessage" role="alert" aria-live="polite"></p>
+            </form>
+
+            <section class="admin-product-panel" id="adminProductPanel" hidden>
+                <div class="admin-panel-heading">
+                    <h2>ADD A PRODUCT</h2>
+                    <button class="admin-logout" id="adminLogout" type="button">LOG OUT</button>
+                </div>
+
+                <form class="admin-form" id="adminProductForm">
+                    <label for="productName">Product name</label>
+                    <input id="productName" name="name" maxlength="80" required>
+
+                    <label for="productPrice">Price (₹)</label>
+                    <input id="productPrice" name="price" type="number" min="1" max="1000000" step="1" required>
+
+                    <label for="productCategory">Category</label>
+                    <select id="productCategory" name="category" required>
+                        <option value="oversized">Oversized</option>
+                        <option value="graphic">Graphic</option>
+                        <option value="minimal">Minimal</option>
+                        <option value="streetwear">Streetwear</option>
+                    </select>
+
+                    <label for="productBadge">Badge (optional)</label>
+                    <input id="productBadge" name="badge" maxlength="20" placeholder="NEW">
+
+                    <label for="productImage">Product photo (JPG, PNG or WebP, max 5 MB)</label>
+                    <input id="productImage" name="image" type="file" accept="image/jpeg,image/png,image/webp" required>
+                    <img class="admin-image-preview" id="productImagePreview" alt="Selected product photo" hidden>
+
+                    <button class="btn btn-dark" type="submit">ADD PRODUCT</button>
+                    <p class="admin-message" id="adminProductMessage" role="status" aria-live="polite"></p>
+                    <a class="admin-view-store" id="adminViewStore" href="INDEX.html#shop" hidden>VIEW STORE</a>
+                </form>
+            </section>
+
+            <section class="admin-settings-panel" id="adminSettingsPanel" hidden>
+                <div class="admin-panel-heading">
+                    <h2>WHATSAPP ORDERS</h2>
+                </div>
+                <form class="admin-form" id="adminSettingsForm">
+                    <label for="adminWhatsAppNumber">Admin WhatsApp number</label>
+                    <input id="adminWhatsAppNumber" name="whatsappNumber" type="tel" autocomplete="tel"
+                        maxlength="24" placeholder="+91 9876543210">
+                    <p class="admin-settings-help">Include country code. Customers can open a prefilled order message after checkout and send it from WhatsApp.</p>
+                    <button class="btn btn-dark" type="submit">SAVE NUMBER</button>
+                    <p class="admin-message" id="adminSettingsMessage" role="status" aria-live="polite"></p>
+                </form>
+            </section>
+
+            <section class="admin-orders-panel" id="adminOrdersPanel" hidden>
+                <div class="admin-panel-heading">
+                    <h2>CUSTOMER ORDERS</h2>
+                    <button class="admin-logout" id="refreshOrders" type="button">REFRESH</button>
+                </div>
+                <p class="admin-message" id="adminOrderMessage" role="status" aria-live="polite"></p>
+                <div class="admin-order-list" id="adminOrderList"></div>
+            </section>
+        </section>
+    </main>
+
+    <script src="admin.js"></script>
+</body>
+
+</html>
